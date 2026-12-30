@@ -27,6 +27,7 @@ const ScaffoldPage = lazy(() => import("./pages/ScaffoldPage.jsx"));
 // the site — the main site, /today, /day — can link to one canonical
 // copy.
 const PrivacyPolicy = lazy(() => import("./pages/legal/PrivacyPolicy.jsx"));
+const AppPrivacyPolicy = lazy(() => import("./pages/legal/AppPrivacyPolicy.jsx"));
 const TermsAndConditions = lazy(() => import("./pages/legal/TermsAndConditions.jsx"));
 const CookiePolicy = lazy(() => import("./pages/legal/CookiePolicy.jsx"));
 const Disclaimer = lazy(() => import("./pages/legal/Disclaimer.jsx"));
@@ -103,6 +104,7 @@ export default function App() {
 
       {/* Legal. */}
       <Route path="/privacy-policy" element={page(<PrivacyPolicy />)} />
+      <Route path="/app-privacy-policy" element={page(<AppPrivacyPolicy />)} />
       <Route path="/terms-and-conditions" element={page(<TermsAndConditions />)} />
       <Route path="/cookie-policy" element={page(<CookiePolicy />)} />
       <Route path="/disclaimer" element={page(<Disclaimer />)} />

@@ -31,6 +31,7 @@ const ROUTES = [
   { path: "/editorial-policy", changefreq: "yearly", priority: "0.3" },
   { path: "/day", changefreq: "monthly", priority: "0.6" },
   { path: "/privacy-policy", changefreq: "yearly", priority: "0.2" },
+  { path: "/app-privacy-policy", changefreq: "yearly", priority: "0.2" },
   { path: "/terms-and-conditions", changefreq: "yearly", priority: "0.2" },
   { path: "/cookie-policy", changefreq: "yearly", priority: "0.2" },
   { path: "/disclaimer", changefreq: "yearly", priority: "0.2" },
