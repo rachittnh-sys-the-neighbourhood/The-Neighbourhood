@@ -50,6 +50,7 @@ const ROUTES = [
   "/fatherhood",
   "/parent-guides",
   "/privacy-policy",
+  "/app-privacy-policy",
   "/terms-and-conditions",
   "/cookie-policy",
   "/disclaimer",

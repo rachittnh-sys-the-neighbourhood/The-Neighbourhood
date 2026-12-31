@@ -22,6 +22,11 @@ export default function LegalLayout({
   path,
   sections = [],
   children,
+  // Defaults to the shared four-document meta. A genuinely separate
+  // document (e.g. the mobile app's own Privacy Policy, which has its own
+  // launch date and version history) passes its own meta object instead,
+  // so bumping it never touches the website's four documents.
+  meta = LEGAL_META,
 }) {
   const [waitlistOpen, setWaitlistOpen] = useState(false);
 
@@ -50,17 +55,17 @@ export default function LegalLayout({
               <dt className="inline font-semibold text-deep-purple">
                 Effective date
               </dt>
-              <dd className="ml-1 inline">{LEGAL_META.effectiveDate}</dd>
+              <dd className="ml-1 inline">{meta.effectiveDate}</dd>
             </div>
             <div>
               <dt className="inline font-semibold text-deep-purple">
                 Last updated
               </dt>
-              <dd className="ml-1 inline">{LEGAL_META.lastUpdated}</dd>
+              <dd className="ml-1 inline">{meta.lastUpdated}</dd>
             </div>
             <div>
               <dt className="inline font-semibold text-deep-purple">Version</dt>
-              <dd className="ml-1 inline">{LEGAL_META.version}</dd>
+              <dd className="ml-1 inline">{meta.version}</dd>
             </div>
           </dl>
         </Container>

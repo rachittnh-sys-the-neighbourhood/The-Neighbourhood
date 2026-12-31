@@ -39,8 +39,8 @@ export default function PrivacyPolicy() {
         <p>
           This Privacy Policy applies to everyone who visits our website,
           joins our waitlist, or uses our product previews. It does not
-          apply to any other product, including a future mobile app, which
-          will carry its own privacy policy at the time it launches.
+          apply to the mobile app, which has its own{" "}
+          <Link to="/app-privacy-policy">App Privacy Policy</Link>.
         </p>
         <p>
           By using the Services, you agree to the collection and use of
